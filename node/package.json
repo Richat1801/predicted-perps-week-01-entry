@@ -1,0 +1,1 @@
+{"description":"Low-variance crypto perpetuals bot for predicted-perps-week-01 on predicted.gg","engines":{"node":">=22"},"license":"MIT","name":"steady-tide-perps-bot","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","selftest":"SELFTEST=1 node bot.mjs"},"type":"module","version":"1.0.0"}
